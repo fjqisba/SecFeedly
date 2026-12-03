@@ -1,6 +1,19 @@
 [
   {
     "id": 1,
+    "title": "Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption",
+    "source": "SentinelOne Blog",
+    "source_icon": "🛡️",
+    "url": "https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/",
+    "summary": "Learn how to accelerate your post-quantum cryptography migration and find weak encryption using SentinelOne's PQC Readiness dashboard and hunt queries.",
+    "tags": [
+      "安全"
+    ],
+    "date": "2026-12-03",
+    "read_time": 1
+  },
+  {
+    "id": 2,
     "title": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
     "source": "SentinelOne Blog",
     "source_icon": "🛡️",
@@ -13,7 +26,7 @@
     "read_time": 1
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Context-Aware DSP Analysis: TMS320 C6x",
     "source": "Binary Ninja Blog",
     "source_icon": "🥷",
@@ -27,7 +40,7 @@
     "read_time": 1
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "How to fit a Truck In a Box",
     "source": "Quarkslab Blog",
     "source_icon": "⚗️",
@@ -40,7 +53,7 @@
     "read_time": 1
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",
     "source": "SentinelOne Blog",
     "source_icon": "🛡️",
@@ -54,7 +67,7 @@
     "read_time": 1
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",
     "source": "SentinelOne Blog",
     "source_icon": "🛡️",
