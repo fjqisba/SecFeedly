@@ -1,6 +1,20 @@
 [
   {
     "id": 1,
+    "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
+    "source": "SentinelOne Blog",
+    "source_icon": "🛡️",
+    "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
+    "summary": "FBI launches Countershift against AI-speed attacks, agentic attack frameworks hit federal agencies, and NSA urges immediate post-quantum migration.",
+    "tags": [
+      "Go",
+      "AI"
+    ],
+    "date": "2026-12-04",
+    "read_time": 1
+  },
+  {
+    "id": 2,
     "title": "Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption",
     "source": "SentinelOne Blog",
     "source_icon": "🛡️",
@@ -13,7 +27,7 @@
     "read_time": 1
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",
     "source": "SentinelOne Blog",
     "source_icon": "🛡️",
@@ -26,7 +40,7 @@
     "read_time": 1
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Context-Aware DSP Analysis: TMS320 C6x",
     "source": "Binary Ninja Blog",
     "source_icon": "🥷",
@@ -40,7 +54,7 @@
     "read_time": 1
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "How to fit a Truck In a Box",
     "source": "Quarkslab Blog",
     "source_icon": "⚗️",
